@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Samarkan";
+  src: url("./assests/SAMAN.TTF") format("truetype");
+}
+
+.faux-text {
+  font-family: "Samarkan";
+  font-size: 25px;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.logo-text {
+  font-family: 'Samarkan';
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  background: linear-gradient(135deg, var(--gold-light), var(--saffron), var(--gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-transform: uppercase;
+  
+}
